@@ -11,8 +11,12 @@ export const STYLESHEETS = [
   "base.css",
   "layout.css",
   "hero.css",
-  "sections.css",
+  "audience.css",
+  "why.css",
+  "offer.css",
   "journey.css",
+  "faq.css",
+  "contact.css",
 ];
 
 // The fonts the stylesheet names, served by the site itself (no Google Fonts request).
