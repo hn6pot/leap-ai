@@ -6,7 +6,7 @@ Applies to every session that touches this repository. The offer itself (audienc
 
 A one-page static site, in French, that presents a small consulting offer: helping small, non-technical French companies and associations adopt AI with Anthropic's tools (organization setup, connectors, skills, MCP, team workshops, a light legal part).
 
-**Positioning: consulting and change management, never "formation".** The copy speaks of AI in general and names Anthropic as the provider; it never names "Claude" and shows no price (`tests/site/copy.test.mjs`). The page must not call what we sell a training (`tests/site/copy.test.mjs` checks it; "organismes de formation" as a client type is the only exception).
+**Positioning: consulting and change management, never "formation".** The copy speaks of AI in general and names Anthropic as the provider; it names "Claude" only in the FAQ answer about Anthropic, and shows no price (`tests/site/copy.test.mjs`). The page must not call what we sell a training (`tests/site/copy.test.mjs` checks it; "organismes de formation" as a client type is the only exception).
 
 ## Language
 

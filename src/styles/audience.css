@@ -1,0 +1,11 @@
+/* Who it is for: the two company profiles. */
+.profiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.profile { display: grid; gap: 14px; align-content: start; background: var(--surface); border: 1px solid var(--line); border-top: 5px solid var(--mark); border-radius: var(--radius); padding: clamp(22px, 3vw, 32px); }
+.profile-size { justify-self: start; font-weight: 700; font-size: 0.85rem; padding: 4px 12px; border-radius: 999px; background: var(--soft); }
+.profile h3 { font-size: clamp(1.3rem, 2.2vw, 1.6rem); font-weight: 800; }
+.profile > p { color: var(--muted); }
+.checks { display: grid; gap: 8px; }
+.checks li { position: relative; padding-left: 30px; font-weight: 600; }
+.checks li::before { content: ""; position: absolute; left: 0; top: 0.25em; width: 20px; height: 20px; border-radius: 50%; background: var(--mint-soft); }
+.checks li::after { content: ""; position: absolute; left: 6px; top: calc(0.25em + 6px); width: 8px; height: 4px; border-left: 2px solid var(--mint); border-bottom: 2px solid var(--mint); transform: rotate(-45deg); }
+@media (max-width: 760px) { .profiles { grid-template-columns: 1fr; } }
